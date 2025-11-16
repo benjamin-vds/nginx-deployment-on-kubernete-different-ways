@@ -1,13 +1,12 @@
 # How to deploy nging in kubernetes
 
-
 source [How to deploy nging in kubernetes](https://www.geeksforgeeks.org/devops/how-to-deploy-nginx-in-kubernetes/#how-to-deploy-nginx-in-kubernetes-a-stepbystep-guide)
 
 source [deploying nginx on kubernetes](https://medium.com/@muppedaanvesh/deploying-nginx-on-kubernetes-a-quick-guide-04d533414967)
 
 all manifest are in manifests
 
-## Deploying Kubernetes Nging Deployment adn Service Yaml Files:
+## Deploying Kubernetes Nging Deployment adn Service Yaml Files
 
 ``
 kubectl apply -f Deployment.yaml
